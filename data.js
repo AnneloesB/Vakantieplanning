@@ -11,8 +11,10 @@ const people = [
   { name: 'Mirjam',     periods: [{ start: '2026-10-17', end: '2026-10-24' }, { start: '2026-12-21', end: '2027-01-04' }, { start: '2027-02-19', end: '2027-02-28' }] },
   { name: 'Willemijn',  periods: [{ start: '2026-10-15', end: '2026-10-25' }, { start: '2026-12-21', end: '2026-12-27' }] },
   { name: 'Siep',       periods: [{ start: '2026-10-10', end: '2026-10-18' }] },
-  { name: 'Marco',      periods: [] },
+  { name: 'Marco',      periods: [{ start: '2026-12-28', end: '2027-01-01' }, { start: '2027-01-11', end: '2027-01-15' }] },
   { name: 'Anouk',      periods: [{ start: '2026-10-26', end: '2026-11-12' }] },
+  { name: 'Dania',      periods: [] },
+  { name: 'Iris',       periods: [] },
 ];
 
 // Jaartal alleen tonen als de datum niet in het huidige jaar valt
