@@ -41,7 +41,23 @@
 <script>
 // Vakantiegegevens staan in data.js
 
-const colors = ['#4A8FDD','#1D9E75','#D85A30','#7F77DD','#BA7517','#993556','#639922','#0F6E56','#888780','#2E7D8C','#B8497A','#5C7A29','#A15C2E','#C2185B','#3F51B5'];
+// Volgorde = volgorde van people in data.js; buren krijgen bewust contrasterende tinten
+const colors = [
+  '#2F6FD0', // Greet      – blauw
+  '#E4572E', // Denise     – oranjerood
+  '#2A9D5C', // Marieke    – groen
+  '#8E44AD', // Michelle   – paars
+  '#C98B00', // Annemarije – goud
+  '#D63384', // Lonneke    – roze
+  '#1798AD', // Anneloes   – cyaan
+  '#8B5A2B', // Mirjam     – bruin
+  '#C0392B', // Willemijn  – rood
+  '#6F9A1E', // Siep       – limoen
+  '#5B4FCF', // Marco      – indigo
+  '#E67E22', // Anouk      – oranje
+  '#A0285A', // Dania      – wijnrood
+  '#00897B', // Iris       – petrol
+];
 
 function getISOWeek(d) {
   const date = new Date(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()));
