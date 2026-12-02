@@ -50,7 +50,7 @@ const colors = [
   '#C98B00', // Annemarije – goud
   '#D63384', // Lonneke    – roze
   '#1798AD', // Anneloes   – cyaan
-  '#8B5A2B', // Mirjam     – bruin
+  '#C9566F', // Mirjam     – oudroze
   '#C0392B', // Willemijn  – rood
   '#6F9A1E', // Siep       – limoen
   '#5B4FCF', // Marco      – indigo
@@ -211,7 +211,7 @@ function renderGantt(rangeStart, rangeEnd) {
   // Legend
   const legend = document.createElement('div');
   legend.style.cssText = 'margin-top:16px;display:flex;flex-wrap:wrap;gap:10px 18px;';
-  sortedPeople.filter(p => p.periods.length > 0).forEach(p => {
+  sortedPeople.forEach(p => {
     const pi = people.indexOf(p);
     const item = document.createElement('span');
     item.style.cssText = 'display:flex;align-items:center;gap:5px;font-size:11px;color:#555;';
